@@ -1,7 +1,7 @@
 /*
 
 CREATED: NOV 13 2025
-UPDATED: NOV 13 2025
+UPDATED: NOV 14 2025
 AUTHOR: BDM JP
 
 */
@@ -168,7 +168,7 @@ ul {
 p {
   font-size: 14px;
   line-height: 28px;
-  color: #4a4a4a;
+  color: #000;
 }
 
 img {
@@ -1230,6 +1230,10 @@ Properties Style
 }
 
 .properties .item .main-button {
+  text-align: center;
+}
+
+.properties .item h4 {
   text-align: center;
 }
 
