@@ -5,15 +5,42 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
-    rel="stylesheet">
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Affordable handyman in New Jersey offering painting, repairs, cleanouts, basement renovations, yard cleanup, demolition, and general handiwork. Fast, reliable, and professional local service. Contact us today.">
 
+  <meta name="keywords"
+    content="handyman NJ, affordable handyman, home repairs, painting services, basement renovation, yard cleanup, demolition services, handyman near me, NJ handyman services, property maintenance">
+
+  <meta name="author" content="Byram Digital Media">
+
+  <!-- Open Graph (Facebook & LinkedIn) -->
+  <meta property="og:title" content="Affordable Handyman | New Jersey Home Repairs & Services">
+  <meta property="og:description"
+    content="Reliable, affordable handyman services in NJ. Painting, repairs, cleanouts, basement work, demolition, and more. Contact us today for fast, professional service.">
+  <meta property="og:image" content="assets/images/featured.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://your-website-url.com">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Affordable Handyman | New Jersey Services">
+  <meta name="twitter:description"
+    content="Affordable handyman providing reliable painting, repairs, cleanouts, demolition, and more throughout New Jersey.">
+  <meta name="twitter:image" content="assets/images/featured.jpg">
+
+  <!-- Local SEO -->
+  <meta name="geo.region" content="US-NJ">
+  <meta name="geo.placename" content="Byram">
+  <meta name="geo.position" content="40.79;-74.40">
+  <meta name="ICBM" content="40.79, -74.40">
   <title>Affordable Handyman | Welcome</title>
 
+  <!-- Font Link -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
   <!-- Bootstrap core CSS -->
   <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-
   <!-- Additional CSS Files -->
   <link rel="stylesheet" href="assets/css/fontawesome.css">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -23,7 +50,7 @@
   <!--
 
 CREATED: NOV 13 2025
-UPDATED: NOV 13 2025
+UPDATED: NOV 14 2025
 AUTHOR: BDM JP
 
 -->
@@ -51,6 +78,7 @@ AUTHOR: BDM JP
           <ul class="info">
             <li><i class="fa fa-envelope"></i> contact@ByramDigitalMedia.com</li>
             <li><i class="fa fa-map"></i> Byram, NJ</li>
+            <li><i class="fa fa-phone"></i> (973) 349-6522</li>
           </ul>
         </div>
         <div class="col-lg-4 col-md-4">
@@ -81,6 +109,8 @@ AUTHOR: BDM JP
               <li><a href="#" class="active">Home</a></li>
               <li><a href="#services">Services</a></li>
               <li><a href="#contact">Contact</a></li>
+              <li><a href="#contact">More</a></li>
+
             </ul>
             <a class='menu-trigger'>
               <span>Menu</span>
@@ -129,6 +159,10 @@ AUTHOR: BDM JP
           <div class="section-heading">
             <h6> About Me</h6>
             <h2>Fast &amp; Reliable</h2>
+
+            <p style="font-size: 18px;">Email: contact@BDM.com</p>
+            <p style="font-size: 18px;">Phone: (973) 349-6522</p>
+
           </div>
           <div class="accordion" id="accordionExample">
             <div class="accordion-item">
@@ -142,8 +176,8 @@ AUTHOR: BDM JP
                 data-bs-parent="#accordionExample">
                 <div class="accordion-body">
                   This handyman is dependable, punctual, and committed to quality workmanship. He completes every job
-                  efficiently, communicates clearly, and ensures lasting results. Clients trust his honesty,
-                  reliability, and consistent attention to detail on every project.</div>
+                  efficiently and ensures lasting results. Clients trust his honesty and
+                  reliability on every project.</div>
               </div>
             </div>
             <div class="accordion-item">
@@ -413,12 +447,32 @@ AUTHOR: BDM JP
 
   <!-- Scripts -->
   <!-- Bootstrap core JavaScript -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="vendor/jquery/jquery.min.js"></script>
   <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
   <script src="assets/js/isotope.min.js"></script>
   <script src="assets/js/owl-carousel.js"></script>
   <script src="assets/js/counter.js"></script>
   <script src="assets/js/custom.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const menuTrigger = document.querySelector(".menu-trigger");
+      const nav = document.querySelector(".main-nav .nav");
+
+      menuTrigger.addEventListener("click", () => {
+        menuTrigger.classList.toggle("active");
+
+        if (nav.classList.contains("open")) {
+          nav.classList.remove("open");
+          nav.style.display = "none";
+        } else {
+          nav.classList.add("open");
+          nav.style.display = "block";
+        }
+      });
+    });
+  </script>
 
 </body>
 
